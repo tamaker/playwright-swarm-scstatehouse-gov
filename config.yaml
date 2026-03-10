@@ -1,0 +1,25 @@
+# SC Statehouse Playwright Swarm Crawler Configuration
+base_url: "https://www.scstatehouse.gov"
+browser_instances: 5
+headless: true
+max_depth: 10
+navigation_timeout: 30000
+request_timeout: 15000
+page_delay: 500
+browser_type: "chromium"
+user_agent: "SCStatehouseCrawler/1.0 (link-checker)"
+allowed_domains:
+  - "www.scstatehouse.gov"
+  - "scstatehouse.gov"
+ignore_patterns:
+  - "*.pdf"
+  - "*.zip"
+  - "*.doc"
+  - "*.docx"
+  - "*.xls"
+  - "*.xlsx"
+  - "mailto:*"
+  - "javascript:*"
+  - "tel:*"
+  - "#*"
+log_level: "INFO"
