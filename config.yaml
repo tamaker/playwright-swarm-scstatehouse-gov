@@ -1,7 +1,7 @@
 # SC Statehouse Playwright Swarm Crawler Configuration
 base_url: "https://www.scstatehouse.gov"
-browser_instances: 5
-headless: true
+browser_instances: 3
+headless: false
 max_depth: 10
 navigation_timeout: 30000
 request_timeout: 15000
